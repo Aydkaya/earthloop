@@ -1,0 +1,94 @@
+{
+ "schema_version": 1,
+ "id": 3,
+ "date": "2027-01-03",
+ "cities": [
+  {
+   "id": "budapest",
+   "name": "Budapest",
+   "country": "HU",
+   "continent": "EU",
+   "lat": 47.4984,
+   "lon": 19.0405,
+   "tier": 1
+  },
+  {
+   "id": "dubai",
+   "name": "Dubai",
+   "country": "AE",
+   "continent": "AS",
+   "lat": 25.0773,
+   "lon": 55.3093,
+   "tier": 1
+  },
+  {
+   "id": "washington-dc",
+   "name": "Washington, D.C.",
+   "country": "US",
+   "continent": "NA",
+   "lat": 38.8951,
+   "lon": -77.0364,
+   "tier": 1
+  },
+  {
+   "id": "accra",
+   "name": "Accra",
+   "country": "GH",
+   "continent": "AF",
+   "lat": 5.556,
+   "lon": -0.1969,
+   "tier": 1
+  },
+  {
+   "id": "karachi",
+   "name": "Karachi",
+   "country": "PK",
+   "continent": "AS",
+   "lat": 24.8608,
+   "lon": 67.0104,
+   "tier": 1
+  },
+  {
+   "id": "bogota",
+   "name": "Bogotá",
+   "country": "CO",
+   "continent": "SA",
+   "lat": 4.6097,
+   "lon": -74.0817,
+   "tier": 1
+  },
+  {
+   "id": "san-francisco",
+   "name": "San Francisco",
+   "country": "US",
+   "continent": "NA",
+   "lat": 37.7749,
+   "lon": -122.4194,
+   "tier": 1
+  },
+  {
+   "id": "lahore",
+   "name": "Lahore",
+   "country": "PK",
+   "continent": "AS",
+   "lat": 31.558,
+   "lon": 74.3507,
+   "tier": 1
+  }
+ ],
+ "optimal_tour": [
+  "budapest",
+  "washington-dc",
+  "san-francisco",
+  "bogota",
+  "accra",
+  "dubai",
+  "karachi",
+  "lahore"
+ ],
+ "facts": [
+  "Longest leg today: Bogotá → Accra, 8,188 km.",
+  "Shortest leg today: Karachi → Lahore, 1,034 km.",
+  "The optimal loop never crosses the equator."
+ ]
+}

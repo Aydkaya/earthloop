@@ -1,0 +1,94 @@
+{
+ "schema_version": 1,
+ "id": 2,
+ "date": "2027-01-02",
+ "cities": [
+  {
+   "id": "brasilia",
+   "name": "Brasília",
+   "country": "BR",
+   "continent": "SA",
+   "lat": -15.7797,
+   "lon": -47.9297,
+   "tier": 1
+  },
+  {
+   "id": "dublin",
+   "name": "Dublin",
+   "country": "IE",
+   "continent": "EU",
+   "lat": 53.3331,
+   "lon": -6.2489,
+   "tier": 1
+  },
+  {
+   "id": "chicago",
+   "name": "Chicago",
+   "country": "US",
+   "continent": "NA",
+   "lat": 41.85,
+   "lon": -87.65,
+   "tier": 1
+  },
+  {
+   "id": "warsaw",
+   "name": "Warsaw",
+   "country": "PL",
+   "continent": "EU",
+   "lat": 52.2298,
+   "lon": 21.0118,
+   "tier": 1
+  },
+  {
+   "id": "manila",
+   "name": "Manila",
+   "country": "PH",
+   "continent": "AS",
+   "lat": 14.6042,
+   "lon": 120.9822,
+   "tier": 1
+  },
+  {
+   "id": "singapore",
+   "name": "Singapore",
+   "country": "SG",
+   "continent": "AS",
+   "lat": 1.2897,
+   "lon": 103.8501,
+   "tier": 1
+  },
+  {
+   "id": "hanoi",
+   "name": "Hanoi",
+   "country": "VN",
+   "continent": "AS",
+   "lat": 21.0245,
+   "lon": 105.8412,
+   "tier": 1
+  },
+  {
+   "id": "houston",
+   "name": "Houston",
+   "country": "US",
+   "continent": "NA",
+   "lat": 29.7633,
+   "lon": -95.3633,
+   "tier": 1
+  }
+ ],
+ "optimal_tour": [
+  "brasilia",
+  "dublin",
+  "warsaw",
+  "hanoi",
+  "singapore",
+  "manila",
+  "chicago",
+  "houston"
+ ],
+ "facts": [
+  "Longest leg today: Manila → Chicago, 13,102 km.",
+  "Shortest leg today: Chicago → Houston, 1,510 km.",
+  "The optimal loop crosses the equator 2 times."
+ ]
+}

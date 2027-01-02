@@ -1,0 +1,84 @@
+{
+ "schema_version": 1,
+ "id": 1,
+ "date": "2027-01-01",
+ "cities": [
+  {
+   "id": "montevideo",
+   "name": "Montevideo",
+   "country": "UY",
+   "continent": "SA",
+   "lat": -34.9033,
+   "lon": -56.1882,
+   "tier": 1
+  },
+  {
+   "id": "rio-de-janeiro",
+   "name": "Rio de Janeiro",
+   "country": "BR",
+   "continent": "SA",
+   "lat": -22.9064,
+   "lon": -43.1822,
+   "tier": 1
+  },
+  {
+   "id": "toronto",
+   "name": "Toronto",
+   "country": "CA",
+   "continent": "NA",
+   "lat": 43.7001,
+   "lon": -79.4163,
+   "tier": 1
+  },
+  {
+   "id": "riyadh",
+   "name": "Riyadh",
+   "country": "SA",
+   "continent": "AS",
+   "lat": 24.6877,
+   "lon": 46.7219,
+   "tier": 1
+  },
+  {
+   "id": "ho-chi-minh-city",
+   "name": "Ho Chi Minh City",
+   "country": "VN",
+   "continent": "AS",
+   "lat": 10.823,
+   "lon": 106.6297,
+   "tier": 1
+  },
+  {
+   "id": "kyiv",
+   "name": "Kyiv",
+   "country": "UA",
+   "continent": "EU",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "tier": 1
+  },
+  {
+   "id": "guangzhou",
+   "name": "Guangzhou",
+   "country": "CN",
+   "continent": "AS",
+   "lat": 23.1167,
+   "lon": 113.25,
+   "tier": 1
+  }
+ ],
+ "optimal_tour": [
+  "montevideo",
+  "rio-de-janeiro",
+  "riyadh",
+  "ho-chi-minh-city",
+  "guangzhou",
+  "kyiv",
+  "toronto"
+ ],
+ "facts": [
+  "Longest leg today: Rio de Janeiro → Riyadh, 11,037 km.",
+  "Shortest leg today: Ho Chi Minh City → Guangzhou, 1,532 km.",
+  "The optimal loop crosses the equator 2 times."
+ ]
+}
